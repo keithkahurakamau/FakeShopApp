@@ -1,0 +1,135 @@
+/* UserDetail.css
+ * Styles for the UserDetail component
+ * Clean, professional styling for user detail view
+ */
+
+.user-detail-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.user-detail-container h2 {
+  margin: 0 0 20px 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #2c3e50;
+  text-align: center;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+}
+
+.user-detail-container p {
+  margin: 12px 0;
+  font-size: 16px;
+  color: #495057;
+  line-height: 1.6;
+}
+
+.user-detail-container p strong {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+/* Loading State Styles */
+.loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #007bff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 16px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-state p {
+  margin: 0;
+  font-size: 16px;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+/* Error State Styles */
+.error-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 8px;
+  color: #721c24;
+}
+
+.error-state h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.error-state p {
+  margin: 0;
+  font-size: 14px;
+  max-width: 400px;
+  line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .user-detail-container {
+    padding: 30px 16px;
+    margin: 0 16px;
+  }
+  
+  .user-detail-container h2 {
+    font-size: 24px;
+  }
+  
+  .user-detail-container p {
+    font-size: 14px;
+  }
+  
+  .loading-state {
+    padding: 40px 16px;
+  }
+  
+  .loading-spinner {
+    width: 32px;
+    height: 32px;
+    border-width: 3px;
+  }
+}
+
+@media (max-width: 480px) {
+  .user-detail-container {
+    padding: 20px 12px;
+    margin: 0 12px;
+  }
+  
+  .user-detail-container h2 {
+    font-size: 20px;
+  }
+  
+  .error-state {
+    padding: 30px 16px;
+  }
+}
